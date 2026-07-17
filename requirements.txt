@@ -1,0 +1,24 @@
+# ===== 核心：多智能体框架 =====
+deepagents==0.4.3
+langgraph==1.0.9
+langchain==1.2.10
+langchain-core==1.2.14
+langchain-openai==1.1.10
+openai==2.21.0
+
+# ===== 配置 / 解析 =====
+python-dotenv==1.2.1
+PyYAML==6.0.3
+
+# ===== 子智能体工具依赖 =====
+tavily-python==0.7.21          # 网络搜索
+ragflow-sdk==0.24.0            # RAGFlow 知识库
+mysql-connector-python==9.6.0  # 数据库查询
+
+# ===== 文档处理（生成 / 解析上传文件）=====
+python-docx==1.2.0             # Word 读写
+pypdf==6.7.2                   # PDF 解析
+pandas==3.0.1                  # 表格数据
+openpyxl==3.1.5                # Excel(.xlsx) 引擎
+Markdown==3.10.2               # Markdown 渲染
+pywin32==311 ; sys_platform == "win32"  # Markdown → PDF（调用本机 Word，仅 Windows）
